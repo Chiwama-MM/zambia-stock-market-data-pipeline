@@ -1,42 +1,37 @@
-# Ignore Python cache and compiled files
+# Secrets and keys
+*.pem
+*.key
+.env
+.env.*
+!.env.example
+.aws/
+
+# Python
 __pycache__/
 *.py[cod]
-*.pyo
-
-# Ignore virtual environments
 venv/
-.env/
-*.venv
+.venv/
 
-# Ignore logs and temporary files
+# Notebooks
+.ipynb_checkpoints/
+
+# Data, third-party documents and logs
+data/
+*.csv
+*.parquet
+*.pdf
 logs/
 *.log
 *.out
 *.tmp
 
-# Ignore data files (CSV, Parquet, etc.)
-data/
-*.csv
-*.parquet
-
-# Ignore AWS credentials (for security)
-.aws/
-*.pem
-
-# Ignore Jupyter Notebook checkpoints
-.ipynb_checkpoints/
-
-# Ignore Airflow logs and metadata
+# Airflow local state
 airflow/
-dags/__pycache__/
-logs/
 
-# Ignore IDE-specific files
+# IDE and OS
+.vs/
 .vscode/
 .idea/
 *.iml
-
-# Ignore system files
 .DS_Store
 Thumbs.db
-

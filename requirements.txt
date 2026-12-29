@@ -1,0 +1,15 @@
+# Versions from the environment the scripts were developed in (Python 3.13.3)
+requests==2.32.3
+beautifulsoup4==4.13.3
+pandas==2.2.3
+numpy==2.2.4
+selenium==4.31.0
+webdriver-manager==4.0.2
+pdfplumber==0.11.6
+# Imported by luse-stock-data-etl.py for the planned S3 load step
+boto3==1.38.11
+s3fs==2025.3.2
+
+# Exploration notebook only
+# matplotlib
+# yfinance
